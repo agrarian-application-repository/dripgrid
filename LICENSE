@@ -1,0 +1,75 @@
+## License and Authorship
+
+**Author:** Manos Vasilakis  
+**Affiliation:** ExTech  
+**Copyright:** © 2026 ExTech.  
+**License:** GNU General Public License v3.0 (GPL-3.0-only)
+
+### GNU General Public License v3.0
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, version 3 of the License.
+
+### Permissions
+
+Under the terms of the GNU General Public License v3.0, you are
+permitted to:
+
+- Use the software for any purpose, including commercial, academic,
+  and research purposes.
+- Study and inspect the source code.
+- Modify and extend the software.
+- Distribute copies of the original or modified software.
+
+### Conditions
+
+Redistribution and modification of this software are subject to the
+following conditions:
+
+- Copyright and license notices must be preserved.
+- Distributed modified versions must include prominent notices
+  stating that the software has been modified and the relevant date.
+- Distributed derivative works covered by the GPL must be licensed
+  under the GNU General Public License v3.0.
+- The corresponding source code must be made available when
+  distributing executable or compiled versions, in accordance
+  with the license.
+- No additional restrictions may be imposed that limit the rights
+  granted under the license.
+
+### Disclaimer of Warranty
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+The entire risk as to the quality and performance of the program
+is with the user.
+
+### Limitation of Liability
+
+To the extent permitted by applicable law, the copyright holders
+and contributors shall not be liable for damages arising from
+the use or inability to use this software, including any general,
+special, incidental, or consequential damages, as provided under
+the GNU General Public License v3.0.
+
+### Copyright and Attribution
+
+Copyright (C) 2026 ExTech.
+
+Developed by Manos Vasilakis, affiliated with ExTech.
+
+Existing copyright, authorship, and licensing notices must be
+preserved in accordance with the GNU General Public License v3.0.
+
+### Full License Text
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see:
+
+https://www.gnu.org/licenses/gpl-3.0.html
+
+The complete and legally binding license is available in the
+[LICENSE](LICENSE) file included in this repository.
