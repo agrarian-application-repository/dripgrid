@@ -5,11 +5,11 @@
 
 <p align="center">
   <a href="https://european-union.europa.eu/">
-    <img src="assets/eu-funded.png" alt="Funded by the European Union" width="280">
+    <img src="https://rea.ec.europa.eu/sites/default/files/styles/embed_medium/public/2026-10/eu_funded_en_0.jpg?itok=fI6Otcjw" width="280">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://agrarian-project.eu/">
-    <img src="assets/agrarian-logo.png" alt="AGRARIAN Project" width="180">
+    <img src="https://agrarian-project.eu/wp-content/uploads/2024/02/agrarian1-80x80.png" alt="AGRARIAN Project" width="180">
   </a>
 </p>
 
