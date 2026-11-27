@@ -9,7 +9,7 @@
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://agrarian-project.eu/">
-    <img src="https://agrarian-project.eu/wp-content/uploads/2024/02/agrarian1-80x80.png" alt="AGRARIAN Project" width="180">
+    <img src="https://agrarian-project.eu/wp-content/uploads/2024/02/agrarian1-80x80.png" alt="AGRARIAN Project" width="80">
   </a>
 </p>
 
