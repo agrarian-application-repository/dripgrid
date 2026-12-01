@@ -1,0 +1,51 @@
+{
+  "applicationName": "dripgrid",
+  "inputNN": {
+    "nnInputName": "model_single.unn",
+    "nnInputModelName": "dripgrid",
+    "nnInputExecutors": 2
+  },
+  "outputNN": {
+    "nnOutputName": "",
+    "nnOutputModelName": "",
+    "nnOutputExecutors": 0
+  },
+  "PCD": {
+    "pcdFile": "",
+    "pcdName": "",
+    "pcdResourceUsageFlag": 0,
+    "DPEResources": 0,
+    "inputPCD": {
+      "inputPCDPipe0": 99,
+      "inputPCDPipe1": 99,
+      "inputPCDPipe2": 99,
+      "inputPCDPipe3": 99
+    },
+    "outputPCD": {
+      "outputPCDPipe0": 99,
+      "outputPCDPipe1": 99,
+      "outputPCDPipe2": 99,
+      "outputPCDPipe3": 99
+    }
+  },
+  "imageExt": ".bin",
+  "mvncLogLevel": 4,
+  "mvncResetAll": 0,
+  "compareAgainstReference": 0,
+  "saveOutputTensor": 1,
+  "folderStructure": {
+    "inputImagesPath": "inputImages/",
+    "outputImagesPath": "outputTensors/",
+    "referenceTensorFolder": "goldOutput/",
+    "cnnsAndPcdFolder": "cnnsAndpcds/"
+  },
+  "Rupia": {
+    "token": "",
+    "jobName": "rupia_demo_AGRARIAN_OC2",
+    "downloadFolderPath": "results/",
+    "downloadResults": true,
+    "sendEmailAlert": true,
+    "printFileList": false,
+    "connection": "USB"
+  }
+}

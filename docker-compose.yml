@@ -1,0 +1,31 @@
+# DripGrid on AGRARIAN Testbed 3. See README.md.
+#   docker compose build                     # or load a saved image: docker load < dripgrid_2.0.0_arm64.tar.gz
+#   docker compose up -d                      # watch mode (default): stays up
+#   docker compose run --rm dripgrid <name>   # one-shot: that payload once
+#   docker compose run --rm --entrypoint /app/run.sh dripgrid   # one-shot: the newest payload once
+# Host paths (left of ':') follow the container guide; adjust them to the device if they differ.
+services:
+  dripgrid:
+    build: .
+    image: dripgrid:2.0.0
+    platform: linux/arm64
+    command: ["--watch"]               # one-shot instead: command: [] (or a payload name)
+    restart: unless-stopped
+    environment:                       # the first 7 are required
+      DRIPGRID_ROOT: "/ubotica"
+      DRIPGRID_NBIOT_INPUT: "data/nbiot_input"
+      DRIPGRID_OUTPUT: "data/output"
+      DRIPGRID_CSA: "bin/csa"
+      DRIPGRID_WORK: "work"            # /app/work, inside the container
+      DRIPGRID_CSA_CONFIG: "config/csa.json"
+      DRIPGRID_LOG_STEPS: "false"
+      DRIPGRID_KEEP_REQUESTS: "false"  # true: keep the response requests in nbiot_input/ (debugging)
+      DRIPGRID_WRITE_EO: "false"        # false: don't write work/runs/<name>/eo.csv (the cells' EO from the pool)
+    volumes:
+      - /ubotica/bin/csa:/ubotica/bin/csa:ro
+      - /ubotica/data/nbiot_input:/ubotica/data/nbiot_input
+      - /ubotica/data/output:/ubotica/data/output
+      # USB access to the CogniSAT-XE2 (see README.md, "USB access"); replace with the device's usual setting.
+      - /dev/bus/usb:/dev/bus/usb
+    device_cgroup_rules:
+      - "c 189:* rmw"

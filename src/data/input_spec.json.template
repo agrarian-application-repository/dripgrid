@@ -1,0 +1,190 @@
+{
+  "source": {
+    "note": "fill in: the training run this scaling comes from"
+  },
+  "input": {
+    "name": "x",
+    "dtype": "float16, little-endian, no header (the .unn is compiled with -ip FP16)",
+    "n_values": 1510,
+    "n_temporal": 1440,
+    "temporal_shape": [
+      480,
+      3
+    ],
+    "context_shape": [
+      5,
+      14
+    ],
+    "order": "temporal (C order: step by step, columns within a step), then context (C order: row by row)",
+    "seq_len": 480,
+    "step": "30 min, the last step is t",
+    "temporal_cols": [
+      "moisture",
+      "temperature",
+      "ec"
+    ],
+    "context_rows": [
+      "nw",
+      "ne",
+      "sw",
+      "se",
+      "live sensor"
+    ],
+    "context_cols": [
+      {
+        "name": "sand_percent",
+        "rule": "scale",
+        "group": "soil",
+        "feature": "sand_percent"
+      },
+      {
+        "name": "clay_percent",
+        "rule": "scale",
+        "group": "soil",
+        "feature": "clay_percent"
+      },
+      {
+        "name": "organic_matter",
+        "rule": "scale",
+        "group": "soil",
+        "feature": "organic_matter"
+      },
+      {
+        "name": "ec",
+        "rule": "scale",
+        "group": "soil",
+        "feature": "ec"
+      },
+      {
+        "name": "elevation",
+        "rule": "scale",
+        "group": "soil",
+        "feature": "elevation"
+      },
+      {
+        "name": "ndmi_latest",
+        "rule": "scale",
+        "group": "eo",
+        "feature": "ndmi"
+      },
+      {
+        "name": "ndmi_delta",
+        "rule": "divide",
+        "group": "eo",
+        "feature": "ndmi"
+      },
+      {
+        "name": "ndre_latest",
+        "rule": "scale",
+        "group": "eo",
+        "feature": "ndre"
+      },
+      {
+        "name": "ndre_delta",
+        "rule": "divide",
+        "group": "eo",
+        "feature": "ndre"
+      },
+      {
+        "name": "nirv_latest",
+        "rule": "scale",
+        "group": "eo",
+        "feature": "nirv"
+      },
+      {
+        "name": "nirv_delta",
+        "rule": "divide",
+        "group": "eo",
+        "feature": "nirv"
+      },
+      {
+        "name": "age",
+        "rule": "raw",
+        "group": null,
+        "feature": null
+      },
+      {
+        "name": "dx",
+        "rule": "raw",
+        "group": null,
+        "feature": null
+      },
+      {
+        "name": "dy",
+        "rule": "raw",
+        "group": null,
+        "feature": null
+      }
+    ]
+  },
+  "output": {
+    "name": "pred",
+    "shape": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "cells": [
+      "nw",
+      "ne",
+      "sw",
+      "se"
+    ],
+    "feature": "moisture",
+    "scaled": true,
+    "note": "moisture = pred * s + m (the output feature's pair); the live sensor's own cell is ignored"
+  },
+  "scaling": {
+    "temporal": {
+      "moisture": {
+        "m": null,
+        "s": null
+      },
+      "temperature": {
+        "m": null,
+        "s": null
+      },
+      "ec": {
+        "m": null,
+        "s": null
+      }
+    },
+    "soil": {
+      "sand_percent": {
+        "m": null,
+        "s": null
+      },
+      "clay_percent": {
+        "m": null,
+        "s": null
+      },
+      "organic_matter": {
+        "m": null,
+        "s": null
+      },
+      "ec": {
+        "m": null,
+        "s": null
+      },
+      "elevation": {
+        "m": null,
+        "s": null
+      }
+    },
+    "eo": {
+      "ndmi": {
+        "m": null,
+        "s": null
+      },
+      "ndre": {
+        "m": null,
+        "s": null
+      },
+      "nirv": {
+        "m": null,
+        "s": null
+      }
+    }
+  }
+}
